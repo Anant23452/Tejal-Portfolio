@@ -1,55 +1,40 @@
 # Tejal — Visual Diary
 
-A private, cinematic photo experience built with React + Vite, Three.js/WebGL, GSAP ScrollTrigger, Locomotive Scroll, and Howler.
+A cinematic photo-interface prototype built with React and Vite, Three.js/WebGL, GSAP, Locomotive Scroll, and Howler.
 
-## Run
+## Run locally
 
-```bash
-npm install
+Use Node.js 24:
+
+~~~sh
+git clone https://github.com/Anant23452/Tejal-Portfolio.git
+cd Tejal-Portfolio
+npm ci
 npm run dev
-```
+~~~
 
-Then open the local URL shown by Vite.
+Open the URL printed by Vite.
 
-## Production build
-
-```bash
+~~~sh
 npm run build
 npm run preview
-```
+~~~
 
-## Add her favorite song
+## Content and structure
 
-Put an audio file at:
+- [src/App.jsx](src/App.jsx): page composition and copy.
+- [src/data/moments.js](src/data/moments.js): gallery-card content.
+- [public/images](public/images): supplied photo assets.
+- `public/music/favorite.mp3`: optional music file to supply locally.
 
-```text
-public/music/favorite.mp3
-```
+The visitor must interact with the page before audible playback. If the optional music file is absent, add an appropriately licensed file or keep the music feature disabled.
 
-The browser requires a user interaction before audible playback, so the visitor taps **Enter experience** or the floating music control first.
+Sections include the hero, layered photo layouts, a horizontal memory rail, detail/editorial views, a music section, and an ending/replay.
 
-## Photos included
+## Privacy and scope
 
-All current photos supplied in this conversation are copied into `public/images/` and already wired into animated sections.
+This project was designed as a personal/local photo prototype. Keep the subject's permission for any public use of their images, and retain rights/credit for music and other third-party media. There is no account-based access control in this frontend; a public deployment is not a private photo store.
 
-## Privacy
+## Validation and next work
 
-This project is intended as a private/local prototype. If the photos came from a private social account, get the subject's permission before publishing them on a public URL.
-
-## Main sections
-
-1. Golden Hours hero
-2. Quiet Places layered parallax layout
-3. Horizontal interactive memory rail
-4. Eyes/detail cinematic section
-5. Music/vinyl section
-6. Traditional/modern editorial section
-7. Minimal ending/replay
-
-## Customize text
-
-Edit `src/App.jsx`.
-
-## Customize gallery cards
-
-Edit `src/data/moments.js`.
+The package includes build/preview scripts but no automated test suite. Check touch/keyboard navigation, audio controls, reduced motion, image loading, and the fallback when WebGL is unavailable before sharing a new version.
